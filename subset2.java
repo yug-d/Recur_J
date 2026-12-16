@@ -1,5 +1,5 @@
 import java.util.*;
-public class subsetII{
+public class subset2{
 
     static void subset(int[]a, int i, List<Integer>list, List<List<Integer>> ans){
 
